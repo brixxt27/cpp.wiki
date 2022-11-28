@@ -1,4 +1,3 @@
-### cpp02
 1. Memory allocation, pointers to members, references, switch statement
 <details>
 <summary> Switch statement </summary>
