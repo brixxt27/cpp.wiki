@@ -6,5 +6,5 @@
 > * http://www.cplusplus.com/reference/iomanip/</br>
 4. You can pass this module without doing exercise 02.
 ## 인강
-* section 1,2,3,4,5 듣기
+* section 1: 코스 소개, 2: 출력, 3: 입력, 4: 일부 새로운 c++기능, 5: 문자열
 * section 6은 파일 입출력이라 당장은 필요 없음
