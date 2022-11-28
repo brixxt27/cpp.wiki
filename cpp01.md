@@ -1,4 +1,4 @@
-1. Memory allocation, pointers to members, references, switch statement
+## Memory allocation, pointers to members, references, switch statement
 <details>
 <summary> Switch statement </summary>
 
@@ -31,5 +31,7 @@ switch (day) {
 ```
 </details>
 
-2. Pointer and reference
-3. You can pass this module without doing exercise 06.
+* Pointer and reference
+* You can pass this module without doing exercise 06.
+## 인강
+section7: 객체지향 프로그래밍(Object-Oriented Programming 1)
