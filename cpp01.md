@@ -33,8 +33,8 @@ switch (day) {
 
 * Pointer and reference
 * You can pass this module without doing exercise 06.
-## 인강
-### section7: 객체지향 프로그래밍(Object-Oriented Programming 1)
+## 인강 section
+### 7: 객체지향 프로그래밍(Object-Oriented Programming 1)
 * 접근 제어자
 * 개체 생성, 소멸, new/delete
 * 생성자 오버로딩, 소멸자
