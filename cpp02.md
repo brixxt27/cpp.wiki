@@ -1,4 +1,4 @@
-Ad-hoc polymorphism, operator overloading and Orthodox Canonical class form
+## Ad-hoc polymorphism, operator overloading and Orthodox Canonical class form
 1. Orthodox Canonical class form
 * Default constructor
 * Copy constructor
