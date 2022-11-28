@@ -5,3 +5,6 @@
 > * http://www.cplusplus.com/reference/string/string/</br>
 > * http://www.cplusplus.com/reference/iomanip/</br>
 4. You can pass this module without doing exercise 02.
+## 인강
+* section 1,2,3,4,5 듣기
+* section 6은 파일 입출력이라 당장은 필요 없음
